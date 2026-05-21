@@ -1,0 +1,4 @@
+pyswisseph>=2.10
+customtkinter>=5.2
+pyinstaller>=6.0
+timezonefinder>=6.0

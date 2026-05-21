@@ -1,0 +1,6 @@
+# Requirements for calculate_all_v5.py (Self-Contained CLI)
+# Single dependency — everything else is embedded in the script.
+#
+# Install: pip install -r scripts/requirements_v5.txt
+
+pyswisseph>=2.10          # Swiss Ephemeris — planetary positions

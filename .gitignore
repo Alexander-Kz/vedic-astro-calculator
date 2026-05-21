@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+.eggs/
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Type checking / testing caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Generated results (calculation output)
+results_v4/
+results_v5/
+results/
+
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node (reference repos)
+node_modules/
+
+# Misc
+*.log
+*.bak
+*.tmp

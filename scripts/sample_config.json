@@ -1,0 +1,9 @@
+{
+  "name": "John Doe",
+  "birth_date": "01/01/1990",
+  "birth_time": "12:00",
+  "timezone": "+03:00",
+  "latitude": 55.7558,
+  "longitude": 37.6173,
+  "city": "Moscow"
+}
